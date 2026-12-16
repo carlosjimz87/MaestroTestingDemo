@@ -1,0 +1,16 @@
+{
+  "run_id": "49915915688",
+  "attempt": "1",
+  "candidate": "6f59ae2b4c2587d1c647954efc2bb703862472ba",
+  "revision": "6f59ae2b4c2587d1c647954efc2bb703862472ba",
+  "tree": "ba0934a246527ef686b93d516cbbe2501a40b9ed",
+  "shard": "2",
+  "cases": [
+    "07_task_swipe_delete",
+    "08_search_filter",
+    "09_profile_settings",
+    "10_pull_to_refresh",
+    "11_navigation_tabs",
+    "12_form_validation"
+  ]
+}

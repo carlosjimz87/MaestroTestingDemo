@@ -1,0 +1,35 @@
+--------- beginning of system
+12-16 22:13:55.876   519  1711 I ActivityManager: Force stopping com.carlosjimz87.maestrotestingdemo appid=10192 user=0: clear data
+12-16 22:13:55.878   519   548 I ActivityManager: Force stopping com.carlosjimz87.maestrotestingdemo appid=10192 user=-1: clearApplicationUserData
+12-16 22:13:56.226   519  1082 I ActivityManager: Force stopping com.carlosjimz87.maestrotestingdemo appid=10192 user=0: from pid 8057
+12-16 22:13:56.279   519  1082 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.carlosjimz87.maestrotestingdemo cmp=com.carlosjimz87.maestrotestingdemo/.MainActivity} with LAUNCH_MULTIPLE from uid 10203 (BAL_ALLOW_PERMISSION) result code=0
+12-16 22:13:56.290   519   549 I ActivityManager: Start proc 8065:com.carlosjimz87.maestrotestingdemo/u0a192 for next-top-activity {com.carlosjimz87.maestrotestingdemo/com.carlosjimz87.maestrotestingdemo.MainActivity}
+12-16 22:13:57.506   519  2007 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10192. pid: 8065
+--------- beginning of main
+12-16 22:13:57.631  8065  8065 W OpenGLRenderer: Unknown dataspace 0
+12-16 22:13:58.537  8065  8082 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-16 22:13:58.852   519   538 I ActivityTaskManager: Displayed com.carlosjimz87.maestrotestingdemo/.MainActivity for user 0: +2s580ms
+12-16 22:13:58.865  8065  8079 I OpenGLRenderer: Davey! duration=1333ms; Flags=1, FrameTimelineVsyncId=39696, IntendedVsync=322674425611, Vsync=322791092273, InputEventId=0, HandleInputStart=322799799892, AnimationStart=322799803782, PerformTraversalsStart=322799895587, DrawStart=323765046066, FrameDeadline=322691092277, FrameInterval=322799692425, FrameStartTime=16666666, SyncQueued=323776158437, SyncStart=323776384276, IssueDrawCommandsStart=323776632471, SwapBuffers=323904945419, FrameCompleted=324007970732, DequeueBufferDuration=4224, QueueBufferDuration=502865, GpuCompleted=324007970732, SwapBuffersCompleted=323994959709, DisplayPresentTime=16496969387776, CommandSubmissionCompleted=323904945419, 
+12-16 22:13:59.073  8065  8077 I OpenGLRenderer: Davey! duration=1294ms; Flags=0, FrameTimelineVsyncId=39828, IntendedVsync=322924425601, Vsync=323991092225, InputEventId=0, HandleInputStart=324007503164, AnimationStart=324007506220, PerformTraversalsStart=324019022427, DrawStart=324019265542, FrameDeadline=324041092223, FrameInterval=324006950431, FrameStartTime=16666666, SyncQueued=324054775281, SyncStart=324054802616, IssueDrawCommandsStart=324056048501, SwapBuffers=324172412334, FrameCompleted=324218753680, DequeueBufferDuration=3713, QueueBufferDuration=13422575, GpuCompleted=324207874700, SwapBuffersCompleted=324218753680, DisplayPresentTime=20401094660746, CommandSubmissionCompleted=324172412334, 
+12-16 22:13:59.692   519  2007 I ActivityTaskManager: Activity reported stop, but no longer stopping: ActivityRecord{b51ff96 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7} STOPPED
+12-16 22:14:05.367   519  2007 D ActivityManager: sync unfroze 1835 com.google.process.gservices for 7
+12-16 22:14:05.933   519   609 D ActivityManager: freezing 2782 com.android.chrome
+12-16 22:14:05.933   519   609 D ActivityManager: freezing 2952 com.google.android.documentsui
+12-16 22:14:16.482  8065  8078 I OpenGLRenderer: Davey! duration=923ms; Flags=0, FrameTimelineVsyncId=41959, IntendedVsync=340557758229, Vsync=341391091529, InputEventId=0, HandleInputStart=341408263369, AnimationStart=341408266549, PerformTraversalsStart=341412078372, DrawStart=341412230595, FrameDeadline=341591091521, FrameInterval=341407722782, FrameStartTime=16666666, SyncQueued=341414066152, SyncStart=341557362313, IssueDrawCommandsStart=341579273160, SwapBuffers=341580606282, FrameCompleted=341624579333, DequeueBufferDuration=3256, QueueBufferDuration=133384, GpuCompleted=341624579333, SwapBuffersCompleted=341608007831, DisplayPresentTime=0, CommandSubmissionCompleted=341580606282, 
+12-16 22:14:20.297   519   609 D ActivityManager: freezing 831 com.google.android.permissioncontroller
+12-16 22:14:20.660  7934  8120 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-16 22:14:24.831   519   548 I ActivityManager: Force stopping dev.mobile.maestro appid=10203 user=-1: deletePackageX
+12-16 22:14:24.831   519   548 I ActivityManager: Killing 7984:dev.mobile.maestro/u0a203 (adj 0): stop dev.mobile.maestro due to deletePackageX
+12-16 22:14:24.834   519   548 W ActivityManager: Crash of app dev.mobile.maestro running instrumentation ComponentInfo{dev.mobile.maestro.test/androidx.test.runner.AndroidJUnitRunner}
+12-16 22:14:24.835  7934  7934 I AndroidRuntime: VM exiting with result code 0.
+12-16 22:14:24.863   519   548 I ActivityManager: Force stopping dev.mobile.maestro appid=-1 user=0: finished inst
+12-16 22:14:24.868   519   548 W ActivityManager: Error shutting down UiAutomationConnection
+12-16 22:14:24.889   519   915 V ActivityManager: Got obituary of 7984:dev.mobile.maestro
+12-16 22:14:24.963   519   883 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-16 22:14:24.978   519   572 I ActivityManager: Force stopping dev.mobile.maestro appid=10203 user=0: pkg removed
+12-16 22:14:25.001   519   548 D ActivityManager: sync unfroze 2782 com.android.chrome for 3
+12-16 22:14:25.054   519   548 D ActivityManager: sync unfroze 2952 com.google.android.documentsui for 3
+12-16 22:14:25.078   519   610 D ActivityManager: sync unfroze 831 com.google.android.permissioncontroller for 6
+12-16 22:14:25.144   519   548 I ActivityManager: Force stopping dev.mobile.maestro.test appid=10204 user=-1: deletePackageX
+12-16 22:14:25.172   519   572 I ActivityManager: Force stopping dev.mobile.maestro.test appid=10204 user=0: pkg removed
+12-16 22:14:25.235   519   548 D ActivityManager: sync unfroze 2067 android.process.media for 3

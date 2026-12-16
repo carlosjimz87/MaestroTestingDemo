@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuites>
+  <testsuite name="Test Suite" device="ci-api34" tests="1" failures="0" time="55.089" timestamp="2026-12-16T22:10:31">
+    <testcase id="08_search_filter" name="08_search_filter" classname="08_search_filter" file="maestro_flows/tests/08_search_filter.yaml" time="55.07" timestamp="2026-12-16T22:10:31" status="SUCCESS"/>
+  </testsuite>
+</testsuites>

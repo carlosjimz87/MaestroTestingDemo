@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites><testsuite name="Test Suite" device="ci-api34" tests="1" failures="0" time="47.476" timestamp="2026-12-16T22:09:46">
+    <testcase id="01_login_validation" name="01_login_validation" classname="01_login_validation" file="maestro_flows/tests/01_login_validation.yaml" time="47.456" timestamp="2026-12-16T22:09:46" status="SUCCESS" />
+  </testsuite>
+<testsuite name="Test Suite" device="ci-api34" tests="1" failures="0" time="31.792" timestamp="2026-12-16T22:10:53">
+    <testcase id="02_login_success" name="02_login_success" classname="02_login_success" file="maestro_flows/tests/02_login_success.yaml" time="31.77" timestamp="2026-12-16T22:10:53" status="SUCCESS" />
+  </testsuite>
+<testsuite name="Test Suite" device="ci-api34" tests="1" failures="0" time="39.794" timestamp="2026-12-16T22:11:37">
+    <testcase id="03_task_list_scroll" name="03_task_list_scroll" classname="03_task_list_scroll" file="maestro_flows/tests/03_task_list_scroll.yaml" time="39.775" timestamp="2026-12-16T22:11:37" status="SUCCESS" />
+  </testsuite>
+<testsuite name="Test Suite" device="ci-api34" tests="1" failures="0" time="74.374" timestamp="2026-12-16T22:12:28">
+    <testcase id="04_task_create" name="04_task_create" classname="04_task_create" file="maestro_flows/tests/04_task_create.yaml" time="74.351" timestamp="2026-12-16T22:12:28" status="SUCCESS" />
+  </testsuite>
+<testsuite name="Test Suite" device="ci-api34" tests="1" failures="0" time="32.472" timestamp="2026-12-16T22:13:54">
+    <testcase id="05_task_detail" name="05_task_detail" classname="05_task_detail" file="maestro_flows/tests/05_task_detail.yaml" time="32.452" timestamp="2026-12-16T22:13:54" status="SUCCESS" />
+  </testsuite>
+<testsuite name="Test Suite" device="ci-api34" tests="1" failures="0" time="33.16" timestamp="2026-12-16T22:14:38">
+    <testcase id="06_task_complete" name="06_task_complete" classname="06_task_complete" file="maestro_flows/tests/06_task_complete.yaml" time="33.142" timestamp="2026-12-16T22:14:38" status="SUCCESS" />
+  </testsuite>
+</testsuites>

@@ -1,0 +1,42 @@
+Success
+
+Waiting for flows to complete...
+[Passed] 07_task_swipe_delete (35s)
+
+1/1 Flow Passed in 35s
+
+Success
+
+Waiting for flows to complete...
+[Passed] 08_search_filter (55s)
+
+1/1 Flow Passed in 55s
+
+Success
+
+Waiting for flows to complete...
+[Passed] 09_profile_settings (44s)
+
+1/1 Flow Passed in 44s
+
+Success
+
+Waiting for flows to complete...
+[Passed] 10_pull_to_refresh (27s)
+
+1/1 Flow Passed in 27s
+
+Success
+
+Waiting for flows to complete...
+[Passed] 11_navigation_tabs (35s)
+
+1/1 Flow Passed in 35s
+
+Success
+
+Waiting for flows to complete...
+[Passed] 12_form_validation (29s)
+
+1/1 Flow Passed in 29s
+

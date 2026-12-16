@@ -1,0 +1,42 @@
+Success
+
+Waiting for flows to complete...
+[Passed] 01_login_validation (47s)
+
+1/1 Flow Passed in 47s
+
+Success
+
+Waiting for flows to complete...
+[Passed] 02_login_success (32s)
+
+1/1 Flow Passed in 32s
+
+Success
+
+Waiting for flows to complete...
+[Passed] 03_task_list_scroll (40s)
+
+1/1 Flow Passed in 40s
+
+Success
+
+Waiting for flows to complete...
+[Passed] 04_task_create (1m 14s)
+
+1/1 Flow Passed in 1m 14s
+
+Success
+
+Waiting for flows to complete...
+[Passed] 05_task_detail (32s)
+
+1/1 Flow Passed in 32s
+
+Success
+
+Waiting for flows to complete...
+[Passed] 06_task_complete (33s)
+
+1/1 Flow Passed in 33s
+

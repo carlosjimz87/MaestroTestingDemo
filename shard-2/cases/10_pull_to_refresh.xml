@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuites>
+  <testsuite name="Test Suite" device="ci-api34" tests="1" failures="0" time="27.329" timestamp="2026-12-16T22:12:32">
+    <testcase id="10_pull_to_refresh" name="10_pull_to_refresh" classname="10_pull_to_refresh" file="maestro_flows/tests/10_pull_to_refresh.yaml" time="27.312" timestamp="2026-12-16T22:12:32" status="SUCCESS"/>
+  </testsuite>
+</testsuites>

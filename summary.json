@@ -1,0 +1,72 @@
+{
+  "run_id": "49915915688",
+  "attempt": "1",
+  "candidate": "6f59ae2b4c2587d1c647954efc2bb703862472ba",
+  "revision": "6f59ae2b4c2587d1c647954efc2bb703862472ba",
+  "tree": "ba0934a246527ef686b93d516cbbe2501a40b9ed",
+  "shard": "1",
+  "cases": [
+    {
+      "case": "01_login_validation",
+      "seconds": 47.456,
+      "shard": "1"
+    },
+    {
+      "case": "02_login_success",
+      "seconds": 31.77,
+      "shard": "1"
+    },
+    {
+      "case": "03_task_list_scroll",
+      "seconds": 39.775,
+      "shard": "1"
+    },
+    {
+      "case": "04_task_create",
+      "seconds": 74.351,
+      "shard": "1"
+    },
+    {
+      "case": "05_task_detail",
+      "seconds": 32.452,
+      "shard": "1"
+    },
+    {
+      "case": "06_task_complete",
+      "seconds": 33.142,
+      "shard": "1"
+    },
+    {
+      "case": "07_task_swipe_delete",
+      "seconds": 35.048,
+      "shard": "2"
+    },
+    {
+      "case": "08_search_filter",
+      "seconds": 55.07,
+      "shard": "2"
+    },
+    {
+      "case": "09_profile_settings",
+      "seconds": 44.394,
+      "shard": "2"
+    },
+    {
+      "case": "10_pull_to_refresh",
+      "seconds": 27.312,
+      "shard": "2"
+    },
+    {
+      "case": "11_navigation_tabs",
+      "seconds": 34.724,
+      "shard": "2"
+    },
+    {
+      "case": "12_form_validation",
+      "seconds": 29.213,
+      "shard": "2"
+    }
+  ],
+  "passed": true,
+  "apk_sha256": "dbcc50b682ef48fb6001bdbfceb3cea91f59e306c669e902395f6edbf0cdfd09"
+}

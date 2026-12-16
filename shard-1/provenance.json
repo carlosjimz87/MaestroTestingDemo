@@ -1,0 +1,16 @@
+{
+  "run_id": "49915915688",
+  "attempt": "1",
+  "candidate": "6f59ae2b4c2587d1c647954efc2bb703862472ba",
+  "revision": "6f59ae2b4c2587d1c647954efc2bb703862472ba",
+  "tree": "ba0934a246527ef686b93d516cbbe2501a40b9ed",
+  "shard": "1",
+  "cases": [
+    "01_login_validation",
+    "02_login_success",
+    "03_task_list_scroll",
+    "04_task_create",
+    "05_task_detail",
+    "06_task_complete"
+  ]
+}
